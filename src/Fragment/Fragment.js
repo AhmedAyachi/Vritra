@@ -1,5 +1,5 @@
 import {findItem} from "../index.js";
-import {setElementStyle,addElementClassName,HtmlSanitizer,vr} from "../VritraElement/VritraElement.js";
+import {setElementStyle,addElementClassName,HtmlSanitizer} from "../VritraElement/VritraElement.js";
 
 
 export class VritraFragment extends DocumentFragment {
